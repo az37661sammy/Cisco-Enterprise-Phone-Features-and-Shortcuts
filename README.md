@@ -8,12 +8,14 @@ This project documents useful features, shortcuts, and configuration methods for
 
 The goal is to help other users understand, configure, and enable features on their Cisco phones, especially when using third-party PBX platforms such as FreePBX.
 
-| Cisco Model | Tested Feature | Result |
+## Tested Cisco Models
 
-|---|---|---|
-| Cisco 8961 | Call History | Successfully tested |
-| Cisco 8861 | Call History | Successfully tested |
-| Other Cisco Models | — | Coming soon in the future |
+| Cisco Model | Tested Feature | Result |
+| ----------- | -------------- | ------------------- |
+| Cisco 8961  | Call History   | Successfully tested |
+| Cisco 8861  | Call History   | Successfully tested |
+
+**Other Cisco models coming soon in the future!**
 
 ## Documented Features
 
