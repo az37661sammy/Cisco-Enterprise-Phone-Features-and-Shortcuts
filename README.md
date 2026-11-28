@@ -255,6 +255,18 @@ Use placeholders such as:
 - `YOUR_PASSWORD`
 - `YOUR_MAC_ADDRESS`
 
+### Experimental Compatibility
+
+The `phoneServices.xml` configuration may also work on other Cisco Enterprise IP Phone models, including the Cisco 8811, 8841, 8845, 8851, and other compatible models.
+
+However, compatibility has not yet been confirmed on these additional models.
+
+Users are welcome to test the existing configuration on other Cisco phones and share their results.
+
+**Important:** Successful testing on one Cisco phone model does not guarantee compatibility with another. Results may vary depending on the phone model, SIP firmware version, and supported XML services.
+
+Only confirmed working configurations will be listed as successfully tested in this repository.
+
 ## Disclaimer
 
 This is an independent community project. It is not affiliated with, endorsed by, or sponsored by Cisco Systems, Sangoma Technologies, or the Asterisk project.
